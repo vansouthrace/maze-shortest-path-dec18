@@ -1,8 +1,8 @@
 # Fastest Python 3.13 Maze Shortest-Path Solver
 
-![Python 3.13](https://img.shields.io/badge/Python-3.13-blue)
-![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange)
-![MIT license](https://img.shields.io/badge/license-MIT-green)
+![make.fun competition](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447.svg)
+![make.fun rank](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/vansouthrace/maze-shortest-path-dec18/rank.svg)
+![make.fun reward](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/vansouthrace/maze-shortest-path-dec18/reward.svg)
 
 Entry for the make.fun competition
 [Fastest Python 3.13 Maze Shortest-Path Solver](https://make.fun/c/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447).
